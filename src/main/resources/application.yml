@@ -9,7 +9,8 @@ spring:
       ddl-auto: create
     properties:
 #      show_sql: true
-      format_sql: true
+      hibernate:
+        format_sql: true
 
 logging:
   level:
