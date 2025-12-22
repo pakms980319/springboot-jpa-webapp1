@@ -49,6 +49,7 @@ dependencies {
 	// (선택) 테스트에서도 Querydsl 사용 시
 	testAnnotationProcessor 'com.querydsl:querydsl-apt:5.1.0:jakarta'
 
+	implementation 'com.fasterxml.jackson.datatype:jackson-datatype-hibernate5-jakarta'
 }
 
 tasks.named('test') {
