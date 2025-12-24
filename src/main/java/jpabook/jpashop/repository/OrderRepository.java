@@ -106,11 +106,11 @@ public class OrderRepository {
 
 	public List<Order> findAll(OrderSearch orderSearch) {
 		return query.selectFrom(order)
-					.distinct()
+		            .distinct()
 		            .join(order.member, member)
-					.fetchJoin()
+		            .fetchJoin()
 		            .where(statusEq(orderSearch.getOrderStatus()),
-			                nameLike(orderSearch.getMemberName()))
+			            nameLike(orderSearch.getMemberName()))
 		            .limit(1000)
 		            .fetch();
 	}
